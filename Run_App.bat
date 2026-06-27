@@ -1,0 +1,10 @@
+@echo off
+REM Launches Excel Image Toolkit without a console window.
+cd /d "%~dp0"
+
+where pythonw >nul 2>nul
+if %errorlevel%==0 (
+    start "" pythonw app.py
+) else (
+    start "" python app.py
+)
